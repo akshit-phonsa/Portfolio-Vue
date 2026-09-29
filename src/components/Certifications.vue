@@ -441,6 +441,17 @@ const certificates = ref([
         file: 'https://learn.microsoft.com/en-in/users/phonsaakshit/credentials/a5f88819cc61cea1',
         badgeColor: 'bg-pink-600',
         bgPlaceholder: 'bg-linear-to-br from-pink-800/60 to-purple-900/60'
+    },
+    {
+        id: 16,
+        title: 'Build With Gemini',
+        issuer: 'Google',
+        date: '2026',
+        category: 'Gemini',
+        type: 'pdf',
+        file: '/assets/certificates//BuildwithGemini_Badge20260929-20-hv5g29.pdf',
+        badgeColor: 'bg-pink-600',
+        bgPlaceholder: 'bg-linear-to-br from-pink-800/60 to-purple-900/60'
     }
 ])
 
