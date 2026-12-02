@@ -135,28 +135,28 @@ const projects = ref([
             { name: "Code", url: "https://github.com/akshit-phonsa/uber-clone", icon: CodeBracketIcon, class: "text-pink-400 hover:text-pink-300" }
         ]
     },
+    // {
+    //     id: 2,
+    //     title: "Portfolio App",
+    //     description: "Cross-platform Portfolio application with real-time collaboration and notifications.",
+    //     image: "../assets/portfolio.png",
+    //     category: "Frontend",
+    //     borderColor: "border-pink-500/20",
+    //     badgeColor: "bg-pink-500",
+    //     technologies: [
+    //         { name: "Vue JS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
+    //         { name: "HTML", class: "bg-purple-500/20 border-purple-400/30 text-purple-200" },
+    //         { name: "CSS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
+    //         { name: "Tailwind CSS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
+    //         { name: "JS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" }
+    //     ],
+    //     links: [
+    //         { name: "Live Demo", url: "#", icon: EyeIcon, class: "text-purple-400 hover:text-purple-300" },
+    //         { name: "Code", url: "#", icon: CodeBracketIcon, class: "text-pink-400 hover:text-pink-300" }
+    //     ]
+    // },
     {
         id: 2,
-        title: "Portfolio App",
-        description: "Cross-platform Portfolio application with real-time collaboration and notifications.",
-        image: "../assets/portfolio.png",
-        category: "Frontend",
-        borderColor: "border-pink-500/20",
-        badgeColor: "bg-pink-500",
-        technologies: [
-            { name: "Vue JS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
-            { name: "HTML", class: "bg-purple-500/20 border-purple-400/30 text-purple-200" },
-            { name: "CSS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
-            { name: "Tailwind CSS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
-            { name: "JS", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" }
-        ],
-        links: [
-            { name: "Live Demo", url: "#", icon: EyeIcon, class: "text-purple-400 hover:text-purple-300" },
-            { name: "Code", url: "#", icon: CodeBracketIcon, class: "text-pink-400 hover:text-pink-300" }
-        ]
-    },
-    {
-        id: 3,
         title: "LinkedIn Clone",
         description: "Built a scalable LinkedIn-style social platform using Spring Boot microservices, Kafka Streams, Kubernetes, Neo4j graph modeling, and a custom UserContextHolder, supporting 10M users and 1B interactions with 65% feed optimization.",
         image: "../assets/linkedin.png",
@@ -176,7 +176,7 @@ const projects = ref([
         ]
     },
     {
-        id: 4,
+        id: 3,
         title: "Code Translator",
         description: "Developed an AI-powered code translator using Spring AI and React that converts code across languages while automatically fixing issues and optimizing performance.",
         image: "../assets/codeTranslator.png",
@@ -195,7 +195,7 @@ const projects = ref([
         ]
     },
     {
-        id: 5,
+        id: 4,
         title: "iNotebook",
         description: "Built a full-stack note-taking application using React, Node.js, Express, and MongoDB with secure authentication, optimized CRUD performance, and email-based note sharing, improving user satisfaction and productivity.",
         image: "../assets/iNotebook.png",
@@ -218,7 +218,7 @@ const projects = ref([
         ]
     },
     {
-        id: 6,
+        id: 5,
         title: "News Monkey",
         description: "Developed a responsive news web application using React, JavaScript, and Bootstrap that fetches real-time news via APIs, categorizes content (General, Sports, Entertainment), and redirects users to full articles for detailed reading.",
         image: "../assets/newsMonkey.png",
@@ -235,6 +235,26 @@ const projects = ref([
         links: [
             { name: "Live Demo", url: "https://youtu.be/MPrWZUODJYs", icon: EyeIcon, class: "text-purple-400 hover:text-purple-300" },
             { name: "Code", url: "https://github.com/akshit-phonsa/newsMonkey", icon: CodeBracketIcon, class: "text-pink-400 hover:text-pink-300" }
+        ]
+    },
+    {
+        id: 6,
+        title: "DocMind",
+        description: "DocMind is a full-stack RAG app (Java, Spring Boot, Spring AI, pgvector, React) that lets users upload documents and ask questions, returning streaming answers with page-level citations.",
+        image: "../assets/docmind.png",
+        category: "Dashboard",
+        borderColor: "border-pink-500/20",
+        badgeColor: "bg-pink-500",
+        technologies: [
+            { name: "React", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
+            { name: "Spring Boot", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
+            { name: "Spring AI", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
+            { name: "PGVector", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" },
+            { name: "PostgresSql", class: "bg-pink-500/20 border-pink-400/30 text-pink-200" }
+        ],
+        links: [
+            { name: "Live Demo", url: "https://youtu.be/NtRMpqC-HUA", icon: EyeIcon, class: "text-purple-400 hover:text-purple-300" },
+            { name: "Code", url: "https://github.com/akshit-phonsa/DocMind", icon: CodeBracketIcon, class: "text-pink-400 hover:text-pink-300" }
         ]
     }
 ])

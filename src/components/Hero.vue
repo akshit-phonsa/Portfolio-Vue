@@ -44,7 +44,7 @@
                             <div class="flex items-center justify-center relative">
                                 <ArrowDownTrayIcon class="w-5 h-5 text-purple-400 group-hover:translate-y-1
                                  transition-transform" />
-                                <span class="pl-3 text-purple-400 font-semibold text-lg"><a href="./assets/resume.pdf" target="_blank" rel="noopener noreferrer">Download CV</a></span>
+                                <span class="pl-3 text-purple-400 font-semibold text-lg"><a href="./assets/resume1.pdf" target="_blank" rel="noopener noreferrer">Download CV</a></span>
                             </div>
                         </button>
                     </div>
@@ -53,11 +53,11 @@
                     <div class="flex items-center justify-center lg:justify-start gap-8 pt-12" 
                     data-aos="fade-up" data-aos-delay="400">
                         <div class="text-center">
-                            <div class="text-2xl font-bold text-purple-400">30+</div>
+                            <div class="text-2xl font-bold text-purple-400">10+</div>
                             <div class="text-purple-200 text-sm">Projects</div>
                         </div>
                         <div class="text-center">
-                            <div class="text-2xl font-bold text-pink-400">1+</div>
+                            <div class="text-2xl font-bold text-pink-400">2+</div>
                             <div class="text-pink-200 text-sm">Years</div>
                         </div>
                         <div class="text-center">

@@ -86,6 +86,8 @@ import {
     Squares2X2Icon,
     BoltIcon,
     CloudIcon,
+    SparklesIcon,
+    CpuChipIcon,
 } from '@heroicons/vue/24/outline';
 
 const services = ref([
@@ -119,11 +121,23 @@ const services = ref([
         name: 'Performance Optimization & Debugging',
         description: 'Improving application speed, fixing bottlenecks, and resolving technical issues across the stack.'
     },
+    // {
+    //     id: 6,
+    //     icon: CloudIcon,
+    //     name: 'Cloud Deployment & DevOps Integration',
+    //     description: 'Deploying applications using Docker, CI/CD pipelines, and cloud platforms for scalability and reliability'
+    // },
     {
-        id: 6,
-        icon: CloudIcon,
-        name: 'Cloud Deployment & DevOps Integration',
-        description: 'Deploying applications using Docker, CI/CD pipelines, and cloud platforms for scalability and reliability'
+        id: 7,
+        icon: SparklesIcon,
+        name: 'RAG Pipeline Development',
+        description: 'Building Retrieval-Augmented Generation pipelines that let LLMs answer from your own documents and data, with document ingestion, chunking, embeddings, vector search, and grounded, source-cited responses.'
     },
+    // {
+    //     id: 8,
+    //     icon: CpuChipIcon,
+    //     name: 'AI Agents & Automation',
+    //     description: 'Designing LLM-powered agents that reason, call tools and APIs, and automate multi-step workflows, with memory, guardrails, and integration into your existing systems.'
+    // },
 ])
 </script>

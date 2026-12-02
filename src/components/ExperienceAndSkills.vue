@@ -156,7 +156,7 @@ const skills = [
     },
     {
         id: 5,
-        title: "DevOps & Cloud",
+        title: "AI Development",
         icon: CloudIcon,
         iconColor: "text-purple-400",
         percentage: 50,
@@ -194,7 +194,7 @@ const experiences = [
 ]
 
 const techStack = [
-    'Vue.js', 'React', 'Spring Boot', 'Java', 'JavaScript', 'Python', 'C', 'MySQL',
+    'Vue.js', 'React', 'Spring Boot', 'Spring AI', 'Java', 'JavaScript', 'Python', 'C', 'MySQL',
     'MongoDB', 'PostgreSQL', 'Tailwind CSS', 'AWS',
     'Docker', 'Git', 'REST APIs', 'Bootstrap', 'Responsive Design'
 ]

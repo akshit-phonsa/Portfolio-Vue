@@ -452,6 +452,17 @@ const certificates = ref([
         file: '/assets/certificates//BuildwithGemini_Badge20260929-20-hv5g29.pdf',
         badgeColor: 'bg-pink-600',
         bgPlaceholder: 'bg-linear-to-br from-pink-800/60 to-purple-900/60'
+    },
+    {
+        id: 17,
+        title: 'Claude Certified Developer - Foundations',
+        issuer: 'Anthropic',
+        date: '2026',
+        category: 'Claude',
+        type: 'pdf',
+        file: '/assets/certificates/Claude_Certified_Developer_Foundations.pdf',
+        badgeColor: 'bg-pink-600',
+        bgPlaceholder: 'bg-linear-to-br from-pink-800/60 to-purple-900/60'
     }
 ])
 

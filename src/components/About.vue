@@ -120,7 +120,7 @@ const about4 = '/assets/About4.png'
 
 const tag = 'Full-Stack Developer | Tech Enthusiast | Problem Solver';
 
-const yearOfExperience = 1;
+const yearOfExperience = 2;
 
 const description = `I'm a passionate full-stack developer with over ${yearOfExperience} years of experience in building dynamic and responsive web applications. I specialize in Java, Spring Boot, React, and database technologies like MySQL and MongoDB. I thrive on solving complex problems and continuously learning new technologies to create innovative solutions that make a difference.`;
 
