@@ -132,7 +132,7 @@ const projects = ref([
         ],
         links: [
             { name: "Live Demo", url: "https://drive.google.com/file/d/1Gm5h0E-Hz15k0__4FfxeL64hMuCygrjD/view?usp=sharing", icon: EyeIcon, class: "text-purple-400 hover:text-purple-300" },
-            { name: "Code", url: "https://github.com/akshit-phonsa/uber-clone", icon: CodeBracketIcon, class: "text-pink-400 hover:text-pink-300" }
+            { name: "Code", url: "https://github.com/akshit-phonsa/uber-clone-spring", icon: CodeBracketIcon, class: "text-pink-400 hover:text-pink-300" }
         ]
     },
     // {
