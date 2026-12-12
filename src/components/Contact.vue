@@ -92,10 +92,10 @@
                             focus:outline-none transition-all"></textarea>
                         </div>
                         
-                        <button type="submit" class="w-full bg-linear-to-r from-purple-500 to-pink-500
+                        <button type="submit" :disabled="isSending" class="w-full bg-linear-to-r from-purple-500 to-pink-500
                          text-white font-semibold py-3 rounded-xl hover:shadow-lg hover:shadow-purple-500/25
-                          transition-all duration-300">
-                            Send Message
+                          transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed">
+                            {{ isSending ? "Sending..." : "Send Message" }}
                         </button>
                     </form>
                 </div>
@@ -128,26 +128,56 @@ const clearForm = () => {
   form.value.message = ""
 }
 
-const sendEmail = () => {
+const isSending = ref(false)
+const GOOGLE_SCRIPT_URL = import.meta.env.VITE_GOOGLE_SCRIPT_URL
 
-  emailjs.send(
-    "service_gzteoc7",
-    "template_ggy80im",
-    {
-      from_name: form.value.name,
-      from_email: form.value.email,
-      subject: form.value.subject,
-      message: form.value.message
-    },
-    "-WMc5C05xxofeFTFc"
-  )
-  .then(() => {
+// Saves the submission as a new row in the Google Sheet (via Apps Script web app)
+const saveToGoogleSheet = async (payload) => {
+  if (!GOOGLE_SCRIPT_URL) throw new Error("VITE_GOOGLE_SCRIPT_URL is not set")
+  // text/plain keeps this a "simple" request, so no CORS preflight is needed
+  const res = await fetch(GOOGLE_SCRIPT_URL, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify(payload)
+  })
+  const data = await res.json()
+  if (data.result !== "success") throw new Error(data.error || "Google Sheet save failed")
+}
+
+const sendEmail = async () => {
+  if (isSending.value) return
+  const { name, email, subject, message } = form.value
+  if (!name.trim() || !email.trim() || !message.trim()) {
+    alert("Please fill in your name, email and message.")
+    return
+  }
+
+  isSending.value = true
+  const [sheetResult, emailResult] = await Promise.allSettled([
+    saveToGoogleSheet({ name, email, subject, message }),
+    emailjs.send(
+      "service_gzteoc7",
+      "template_ggy80im",
+      {
+        from_name: name,
+        from_email: email,
+        subject: subject,
+        message: message
+      },
+      "-WMc5C05xxofeFTFc"
+    )
+  ])
+  isSending.value = false
+
+  if (sheetResult.status === "rejected") console.error("Google Sheet:", sheetResult.reason)
+  if (emailResult.status === "rejected") console.error("EmailJS:", emailResult.reason)
+
+  if (sheetResult.status === "fulfilled" || emailResult.status === "fulfilled") {
     alert("Message sent successfully!")
     clearForm()
-  })
-  .catch((error) => {
-    console.log(error)
-  })
+  } else {
+    alert("Sorry, your message could not be sent. Please email me directly.")
+  }
 }
 
 function shareProfile() {
